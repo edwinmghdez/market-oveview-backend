@@ -2,9 +2,9 @@
 
 namespace App\Services\ParclLabs;
 
+use App\Exceptions\CustomException;
 use App\Services\ParclLabs\ParclLabsServiceInterface;
 use GuzzleHttp\Client;
-use Illuminate\Support\Facades\Log;
 
 class ParclLabsService implements ParclLabsServiceInterface
 {
